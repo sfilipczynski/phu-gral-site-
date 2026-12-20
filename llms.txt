@@ -21,6 +21,7 @@
 ## Poradniki montażu (instrukcje krok po kroku)
 
 - [Montaż prowadnic Blum MOVENTO 760H/766H](https://phu-gral.eu/montaz-prowadnic-blum-movento): Pełny wysuw z Blumotion — wymiary SKW/NL, pozycja wkrętów, osadzenie i regulacja frontu
+- [Montaż szuflady Blum MERIVOBOX](https://phu-gral.eu/montaz-szuflady-blum-merivobox): Wysokości N, M, K, E, F, wzór na dno LW-51 x NL-26, ścianka tylna, prowadnice 40 i 70 kg, regulacja frontu, TIP-ON
 - [Montaż szuflady Blum TANDEMBOX Antaro](https://phu-gral.eu/montaz-szuflady-blum-tandembox-antaro): Wymiary zabudowy KB/LW/NL, nawierty frontu, ścianka tylna, regulacja
 - [Montaż podnośnika Blum AVENTOS HK-S](https://phu-gral.eu/montaz-podnosnika-blum-aventos-hk-s): Małe fronty uchylne — minimalne wymiary, dobór kąta, mocowanie korpusu i zaczepu
 - [Montaż podnośnika Blum AVENTOS HL top](https://phu-gral.eu/montaz-podnosnika-blum-aventos-hl-top): Równoległe unoszenie frontu — dobór siłowników, wymiary frontu, stabilizacja, SERVO-DRIVE
